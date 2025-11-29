@@ -1,0 +1,24 @@
+{
+  "name": "ethers",
+  "version": "1.0.0",
+  "description": "test",
+  "homepage": "https://github.com/shanli/ethers#readme",
+  "bugs": {
+    "url": "https://github.com/shanli/ethers/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shanli/ethers.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0"
+  }
+}
